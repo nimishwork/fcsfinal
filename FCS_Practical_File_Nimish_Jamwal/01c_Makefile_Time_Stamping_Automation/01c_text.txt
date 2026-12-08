@@ -1,0 +1,15 @@
+c) Automating the execution using Make file.
+
+   Make first file named main.c and write the following:
+
+   Second file named add.c and write
+
+   Third file named sub.c and write
+
+   Fourth file named mul.c and write
+
+   Fifth file named calc.h and write
+
+   Then write make file :
+
+   Then write clean:

@@ -1,0 +1,41 @@
+Expected Output:
+
+Virtualization Lab
+
+7. Check the operating system
+
+uname -a
+
+8. Check memory
+
+free -h
+
+Observation
+
+     S.         Activity          Observation
+    No.
+
+1         Virtualization         Oracle
+          software               VirtualBox
+
+2         Virtual        machine Ubuntu-Lab
+          name
+
+3         Guest      operating Ubuntu Linux
+          system
+
+4         RAM allocated          2 GB
+
+5         Virtual disk           20 GB
+
+6       Directory created      lab
+
+7       File created           test.txt
+
+8       File content           Virtualization
+                               Lab
+
+Result
+A virtual machine named Ubuntu-Lab was successfully created using VirtualBox. Ubuntu
+Linux was installed and basic Linux operations were performed inside the virtual
+machine. Thus, the concept of virtualization was successfully demonstrated.

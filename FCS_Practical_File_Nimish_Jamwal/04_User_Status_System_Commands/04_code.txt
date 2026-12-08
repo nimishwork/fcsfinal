@@ -1,0 +1,14 @@
+whoami
+whoami
+id
+who
+tty
+uptime
+free
+hostname
+date
+help
+history
+clear
+clear
+reboot

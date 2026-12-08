@@ -1,0 +1,64 @@
+Expected Output:
+
+Cloud Computing Lab
+
+7. Display Current User
+whoami
+
+Purpose: Displays the username of the currently logged-in user.
+
+8. Check Memory
+free -h
+
+Purpose: Displays the memory/RAM usage of the VM.
+
+9. Check Disk Space
+df -h
+
+Purpose: Displays the available and used disk space.
+
+10. Check Linux Version
+uname -a
+
+Purpose: Displays information about the Linux operating system and kernel.
+
+Observation Table
+   S.       Operation      Command         Result
+  No.
+
+1        Current          pwd           ________
+         directory                      __
+
+2        List files       ls            ________
+
+                                           __
+
+3       Create             mkdir           ________
+        directory          cloudlab        __
+
+4       Change             cd cloudlab ________
+        directory                      __
+
+5       Create file        echo            ________
+                                           __
+
+6       Display file       cat test.txt    ________
+                                           __
+
+7       Current user       whoami          ________
+                                           __
+
+8       Memory             free -h         ________
+                                           __
+
+9       Disk space         df -h           ________
+                                           __
+
+10      Linux              uname -a        ________
+        information                        __
+
+Result
+A cloud-based Ubuntu Linux virtual machine was successfully created and configured.
+Basic Linux operations such as creating directories, creating and displaying files, checking
+memory, checking disk space, and viewing system information were successfully
+performed.

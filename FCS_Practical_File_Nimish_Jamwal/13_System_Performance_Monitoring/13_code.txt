@@ -1,0 +1,12 @@
+top
+htop
+sudo apt update
+sudo apt install htop
+htop
+vmstat
+vmstat 2
+iostat
+sudo apt install sysstat
+iostat
+iostat 2
+free -h
